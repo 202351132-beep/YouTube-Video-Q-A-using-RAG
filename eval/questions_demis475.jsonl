@@ -1,0 +1,48 @@
+{"id": "a00", "question": "What conjecture about patterns in nature did Demis make in his Nobel lecture?", "answerable": true, "gold": [126, 230], "split": "dev"}
+{"id": "a01", "question": "What does he mean by survival of the stablest?", "answerable": true, "gold": [243, 346], "split": "test"}
+{"id": "a02", "question": "Is Demis personally working on the P versus NP problem?", "answerable": true, "gold": [377, 448], "split": "dev"}
+{"id": "a03", "question": "Could emergent systems like cellular automata be simulated on a normal computer?", "answerable": true, "gold": [587, 700], "split": "test"}
+{"id": "a04", "question": "How many possible protein shapes and Go board positions are there?", "answerable": true, "gold": [726, 764], "split": "dev"}
+{"id": "a05", "question": "Can neural networks handle fluid dynamics problems like the Navier-Stokes equations?", "answerable": true, "gold": [764, 866], "split": "test"}
+{"id": "a06", "question": "Does the Veo 3 video model really understand physics?", "answerable": true, "gold": [866, 1047], "split": "dev"}
+{"id": "a07", "question": "Can you learn intuitive physics just by watching, without acting in the world?", "answerable": true, "gold": [1047, 1130], "split": "test"}
+{"id": "a08", "question": "Which game is his all-time favourite?", "answerable": true, "gold": [1725, 1748], "split": "dev"}
+{"id": "a09", "question": "Which early game he worked on had the best learning AI in it?", "answerable": true, "gold": [1405, 1452], "split": "test"}
+{"id": "a10", "question": "How does AlphaEvolve find new solutions?", "answerable": true, "gold": [1852, 1932], "split": "dev"}
+{"id": "a11", "question": "What makes a great scientist different from a merely good one?", "answerable": true, "gold": [2283, 2421], "split": "test"}
+{"id": "a12", "question": "Why is there no such thing as failure in blue-sky research?", "answerable": true, "gold": [2421, 2477], "split": "dev"}
+{"id": "a13", "question": "Which organism would he start with to simulate a whole cell?", "answerable": true, "gold": [2593, 2671], "split": "test"}
+{"id": "a14", "question": "How would you simulate a cell when processes happen at very different time scales?", "answerable": true, "gold": [2671, 2707], "split": "dev"}
+{"id": "a15", "question": "What book on the origin of life does he recommend?", "answerable": true, "gold": [2779, 2816], "split": "test"}
+{"id": "a16", "question": "How good are DeepMind's weather and hurricane forecasts?", "answerable": true, "gold": [3022, 3078], "split": "dev"}
+{"id": "a17", "question": "By when does Demis expect AGI to arrive?", "answerable": true, "gold": [3127, 3186], "split": "test"}
+{"id": "a18", "question": "How would we test whether a system really is AGI?", "answerable": true, "gold": [3186, 3333], "split": "dev"}
+{"id": "a19", "question": "Could an AI trained only on knowledge up to 1900 come up with relativity?", "answerable": true, "gold": [3333, 3432], "split": "test"}
+{"id": "a20", "question": "Is fully automated recursive self-improvement something he wants?", "answerable": true, "gold": [3576, 3655], "split": "dev"}
+{"id": "a21", "question": "Are scaling laws still holding up?", "answerable": true, "gold": [3781, 3888], "split": "test"}
+{"id": "a22", "question": "What share of the breakthroughs behind modern AI came from Google?", "answerable": true, "gold": [3913, 3937], "split": "dev"}
+{"id": "a23", "question": "Is running out of training data a worry?", "answerable": true, "gold": [3937, 3978], "split": "test"}
+{"id": "a24", "question": "Why does building AGI need so much compute?", "answerable": true, "gold": [3978, 4062], "split": "dev"}
+{"id": "a25", "question": "Which sources of energy would he bet on for the future?", "answerable": true, "gold": [4145, 4211], "split": "test"}
+{"id": "a26", "question": "What would happen to clean water access if energy became nearly free?", "answerable": true, "gold": [4211, 4290], "split": "dev"}
+{"id": "a27", "question": "Why are games like chess good for children?", "answerable": true, "gold": [4473, 4529], "split": "test"}
+{"id": "a28", "question": "How does Google DeepMind avoid becoming bureaucratic?", "answerable": true, "gold": [4787, 4890], "split": "dev"}
+{"id": "a29", "question": "How long does it take to train a new major Gemini version?", "answerable": true, "gold": [5336, 5451], "split": "test"}
+{"id": "a30", "question": "What does he think about leaderboards such as LMArena?", "answerable": true, "gold": [5556, 5640], "split": "dev"}
+{"id": "a31", "question": "What will happen to programmers over the next five to ten years?", "answerable": true, "gold": [6147, 6337], "split": "test"}
+{"id": "a32", "question": "What is Demis's p(doom) number?", "answerable": true, "gold": [7088, 7227], "split": "dev"}
+{"id": "a33", "question": "Does he agree with Roger Penrose that consciousness needs quantum effects?", "answerable": true, "gold": [7564, 7669], "split": "test"}
+{"id": "a34", "question": "Did Demis pay himself a salary in the early days of DeepMind?", "answerable": true, "gold": [6021, 6147], "split": "dev"}
+{"id": "a35", "question": "What does he think of Meta's strategy of hiring researchers with huge pay packages?", "answerable": true, "gold": [6021, 6147], "split": "test"}
+{"id": "u00", "question": "What is Demis Hassabis's favourite movie?", "answerable": false, "gold": null, "split": "dev"}
+{"id": "u01", "question": "What did he say about Bitcoin and cryptocurrency?", "answerable": false, "gold": null, "split": "test"}
+{"id": "u02", "question": "Which football club does Demis support?", "answerable": false, "gold": null, "split": "dev"}
+{"id": "u03", "question": "What does Demis eat for breakfast?", "answerable": false, "gold": null, "split": "test"}
+{"id": "u04", "question": "What is his opinion on electric cars?", "answerable": false, "gold": null, "split": "dev"}
+{"id": "u05", "question": "How many employees does DeepMind have in India?", "answerable": false, "gold": null, "split": "test"}
+{"id": "u06", "question": "What did they say about Taylor Swift's music?", "answerable": false, "gold": null, "split": "dev"}
+{"id": "u07", "question": "What vaccine research did they discuss during COVID?", "answerable": false, "gold": null, "split": "test"}
+{"id": "u08", "question": "What is the price of a Gemini subscription?", "answerable": false, "gold": null, "split": "dev"}
+{"id": "u09", "question": "Which marathon has Demis run?", "answerable": false, "gold": null, "split": "test"}
+{"id": "u10", "question": "What does Demis think about cricket?", "answerable": false, "gold": null, "split": "dev"}
+{"id": "u11", "question": "How much coffee does he drink each day?", "answerable": false, "gold": null, "split": "test"}
